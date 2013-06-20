@@ -2,7 +2,7 @@
 
 [Full post with more explanation](http://www.vurt.ru/eng/2013/06/using-flask-and-rauth-for-github-authentication/)
 
-Full module example:
+Code example:
 ```python
 # github.py
 from flask import (Flask, flash, request, redirect, 
