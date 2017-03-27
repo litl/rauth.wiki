@@ -1,7 +1,6 @@
 You must have a Tradeking account and Developer access.
 
-```
-"""Using rauth library maintained by Max Countryman"""
+```python
 from rauth import OAuth1Session
 
 """set application keys issued by TradeKing website when a new developer 
